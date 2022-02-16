@@ -1,0 +1,42 @@
+# Dashboard
+
+## Projects Links
+Team Planning Roadmap and Documents
+* [Weekly Monday Discussion Q1 only](https://docs.google.com/document/d/1eCy3HaKyei0D4QZBHcQ6_qVyORBHrYSHv-K29IfzS_Y/edit#) -- weekly space for team to discuss all things path forward
+* [Marine Acoustics Original Proposal](https://docs.google.com/document/d/1C4gF72b7y71jMSI8jiXII_KtKE4F0nvHQknwWekoAHE/edit#heading=h.q5epzmcyanob) -- very comprehensive document
+* [Marine Acoustics Research Focus Areas](https://docs.google.com/document/d/1aV2U9S39JpaM6LaCUSfVR1lYxj_bctU8-BSB4-fZ0Dc/edit#heading=h.de2n914k3r68) -- moving forward as an internal research proposal document
+
+MIT-AUV 
+* [GDrive](https://drive.google.com/drive/folders/0AALJ9fenTZSwUk9PVA)
+* [GCS - Training data](https://console.cloud.google.com/storage/browser/whoi-su-dolphins-42/MIT?project=allenmli-dolphin-sig-whistle)
+
+WHOI-Dolphin 
+* [GDrive](https://drive.google.com/drive/folders/18AQvR7ocLcn9S78ZJtc9WgfMH0V4YxEx)
+* [GCS](https://console.cloud.google.com/storage/browser/whoi-su-dolphins-42?project=allenmli-dolphin-sig-whistle)
+
+## Machine Learning Research Areas
+|Topic  |Description   |Landscaping   |Prototype   |Notes   |
+|---|---|---|---|---|
+|Multi-source identification on weakly labeled data   |   |   |   |   |
+|Temporal Analysis (with spatial mapping)   |   |   |   |   |
+|Latent space visualization   |   |   |   |   |
+|Unknown sources similarity mapping   |   |   |   |   |
+
+## Toy Dataset
+* [Mobysound mysticetes](http://www.mobysound.org/mysticetes.html)
+* [Orcasound ML dataset](https://github.com/orcasound/orcadata/wiki) -- Use with caution!
+* [Vessel Detection Events Recorded at SanctSound Site SB03_01](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncei.pad:NOAA-Navy-SanctSound_SB03_01_ships)
+
+
+## Abstracts and Papers
+* [WiDS Puget Sound 2022](https://www.widspugetsound.org/) | [Demystifying Acoustic Data for Dolphin Identification](https://docs.google.com/document/d/1VchFcQ8Lzvnjq1u0MAtamh9Hjzy1eJUVK815TbEuNcs/edit?usp=sharing)
+* [ICLR-AI4Earth 2022](https://ai4earthscience.github.io/iclr-2020-workshop/) | [Paper in progress](https://docs.google.com/document/d/18JQ85f6JF7iM2VzxzNNUvUpXi9He-NpcPVkniOzfVJM/edit?usp=sharing)
+
+## Conferences
+International Conference on Acoustical Oceanography and Underwater Acoustics (ICAOUA)
+
+## Kanban Board
+* [team](https://github.com/orgs/AllenMLI/projects/8)
+* [personal](https://github.com/users/louisavz/projects/3)
+
+## Archived
