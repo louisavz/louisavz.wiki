@@ -20,7 +20,7 @@ WHOI-Dolphin
 |Multi-source identification on weakly labeled data   |   |   |   |   |
 |Temporal Analysis (with spatial mapping)   |   |   |   |   |
 |Latent space visualization   |   |   |   |   |
-|Unknown sources similarity mapping   |   |   |   |   |
+|Continual Learning   | Includes catastrophic forgetting, unknown sources similarity mapping, meta-learning, memory replay   | [Papers](https://github.com/louisavz/ContinualLearning/blob/main/README.md)  |   |   |
 
 ## Toy Dataset
 * [Mobysound mysticetes](http://www.mobysound.org/mysticetes.html)
