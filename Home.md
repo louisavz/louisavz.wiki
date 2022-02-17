@@ -19,7 +19,7 @@ WHOI-Dolphin
 |---|---|---|---|---|
 |Multi-source identification on weakly labeled data   |   |   |   |   |
 |Temporal Analysis (with spatial mapping)   |   |   |   |   |
-|Latent space visualization   |   |   |   |   |
+|Latent space visualization   |   |[Papers](https://github.com/louisavz/Visualization/blob/main/README.md)  |   |   |
 |Continual Learning   | Includes catastrophic forgetting, unknown sources similarity mapping, meta-learning, memory replay   | [Papers](https://github.com/louisavz/ContinualLearning/blob/main/README.md)  |   |   |
 
 ## Toy Dataset
@@ -30,13 +30,13 @@ WHOI-Dolphin
 
 ## Abstracts and Papers
 * [WiDS Puget Sound 2022](https://www.widspugetsound.org/) | [Demystifying Acoustic Data for Dolphin Identification](https://docs.google.com/document/d/1VchFcQ8Lzvnjq1u0MAtamh9Hjzy1eJUVK815TbEuNcs/edit?usp=sharing)
-* [ICLR-AI4Earth 2022](https://ai4earthscience.github.io/iclr-2020-workshop/) | [Paper in progress](https://docs.google.com/document/d/18JQ85f6JF7iM2VzxzNNUvUpXi9He-NpcPVkniOzfVJM/edit?usp=sharing)
+* [ICLR-AI4Earth 2022](https://ai4earthscience.github.io/iclr-2020-workshop/) | [Paper in progress](https://docs.google.com/document/d/18JQ85f6JF7iM2VzxzNNUvUpXi9He-NpcPVkniOzfVJM/edit?usp=sharing) | [Experiments tracker](https://docs.google.com/spreadsheets/d/1oq4d2uYuaBrKO9ESnGkI0lLJWujbSbmbZES5UnZE5QI/edit?usp=sharing)
 
 ## Conferences
 International Conference on Acoustical Oceanography and Underwater Acoustics (ICAOUA)
 
 ## Kanban Board
-* [team](https://github.com/orgs/AllenMLI/projects/8)
-* [personal](https://github.com/users/louisavz/projects/3)
+* [Team](https://github.com/orgs/AllenMLI/projects/8)
+* [Personal](https://github.com/users/louisavz/projects/3)
 
 ## Archived
