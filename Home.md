@@ -15,14 +15,16 @@ WHOI-Dolphin
 * [GCS](https://console.cloud.google.com/storage/browser/whoi-su-dolphins-42?project=allenmli-dolphin-sig-whistle)
 
 ## Machine Learning Research Areas
-|Topic  |Description   |Landscaping   |Prototype   |Notes   |
-|---|---|---|---|---|
-|Multi-source identification on weakly labeled data   |   |   |   |   |
-|Temporal Analysis (with spatial mapping)   |   |   |   |   |
-|Latent space visualization   |   |[Papers](https://github.com/louisavz/Visualization/blob/main/README.md)  |   |   |
-|Continual Learning   | Includes catastrophic forgetting, unknown sources similarity mapping, meta-learning, memory replay   | [Papers](https://github.com/louisavz/ContinualLearning/blob/main/README.md)  |   |   |
+|Topics  |Descriptions   |Status | Landscaping   |Prototype   |Notes   |
+|---|---|---|---|---|---|
+|Multi-source identification on weakly labeled data   |   |   |   |   |   |
+|Temporal Analysis (with spatial mapping)   |   |   |   |   |.   |
+|Latent space visualization   |For explainable AI, synthesis of fake data   |   |[Papers](https://github.com/louisavz/Visualization/blob/main/README.md)  |   |   |
+|Continual Learning   | Includes catastrophic forgetting, unknown sources similarity mapping, meta-learning, memory replay   | exploratory  | [Papers](https://github.com/louisavz/ContinualLearning/blob/main/README.md)  |   |   |
 
-## Toy Dataset
+Status: exploratory (landscaping), in progress (prototyping), queue (in queue for discussion)
+
+## Toy Datasets
 * [Mobysound mysticetes](http://www.mobysound.org/mysticetes.html)
 * [Orcasound ML dataset](https://github.com/orcasound/orcadata/wiki) -- Use with caution!
 * [Vessel Detection Events Recorded at SanctSound Site SB03_01](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncei.pad:NOAA-Navy-SanctSound_SB03_01_ships)
