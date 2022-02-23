@@ -31,6 +31,7 @@ Status: exploratory (landscaping), in progress (prototyping), queue (in queue fo
 
 
 ## Abstracts and Papers
+* [24th Biennial Conference on the Biology of Marine Mammals (SMM 2021)](https://www.smmconference.org/) | Deep Learning-Based Recognition of Individual Bottlenose Dolphin Signature Whistles
 * [WiDS Puget Sound 2022](https://www.widspugetsound.org/) | [Demystifying Acoustic Data for Dolphin Identification](https://docs.google.com/document/d/1VchFcQ8Lzvnjq1u0MAtamh9Hjzy1eJUVK815TbEuNcs/edit?usp=sharing)
 * [ICLR-AI4Earth 2022](https://ai4earthscience.github.io/iclr-2020-workshop/) | [Paper in progress](https://docs.google.com/document/d/18JQ85f6JF7iM2VzxzNNUvUpXi9He-NpcPVkniOzfVJM/edit?usp=sharing) | [Experiments tracker](https://docs.google.com/spreadsheets/d/1oq4d2uYuaBrKO9ESnGkI0lLJWujbSbmbZES5UnZE5QI/edit?usp=sharing)
 
