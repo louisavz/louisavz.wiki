@@ -36,7 +36,8 @@ Status: exploratory (landscaping), in progress (prototyping), queue (in queue fo
 * [ICLR-AI4Earth 2022](https://ai4earthscience.github.io/iclr-2020-workshop/) | [Paper in progress](https://docs.google.com/document/d/18JQ85f6JF7iM2VzxzNNUvUpXi9He-NpcPVkniOzfVJM/edit?usp=sharing) | [Experiments tracker](https://docs.google.com/spreadsheets/d/1oq4d2uYuaBrKO9ESnGkI0lLJWujbSbmbZES5UnZE5QI/edit?usp=sharing)
 
 ## Conferences
-International Conference on Acoustical Oceanography and Underwater Acoustics (ICAOUA)
+* International Conference on Acoustical Oceanography and Underwater Acoustics (ICAOUA) | Paper due July 1st 2022
+* International Conference on Underwater Acoustics and the Marine Environment (ICUAME) | Paper due July 1st, 2022 (Journal potential for selected papers)
 
 ## Kanban Board
 * [Team](https://github.com/orgs/AllenMLI/projects/8)
